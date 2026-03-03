@@ -8,3 +8,25 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+ a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+i:hover {
+ color: blue;
+}
+
+.icon-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.icon-link:hover {
+  color: #555;  /* of wat jij wilt */
+  cursor: pointer;
+}
